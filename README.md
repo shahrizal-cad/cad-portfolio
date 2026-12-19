@@ -17,21 +17,15 @@ Repositori ini memuat beberapa kumpulan hasil proyek perancangan mekanik, pemode
 
 🖼️ Cuplikan Karya (Selected Projects)
 
-1. [Nama Proyek 1,Special Purpose Machine Design with Magazine and Penumatic]
+1. Special Purpose Machine Design with Magazine and Penumatic
 
 • Software: SolidWorks (3D Modeling & Assembly), AutoCAD (2D Drafting)
 • Deskripsi: Pemodelan komponen rakitan mekanik beserta penyusunan gambar kerja lengkap dengan toleransi dimensi dan geometris (GD&T) serta Bill of Materials (BOM).
 
-2. [Nama Proyek 2, Conveyor Labelling Machine]
+2. Conveyor Labelling Machine
 
 • Software: SolidWorks (3D Modelling) dan Autocad (2D Drafting)
 • Deskripsi: Rancangan Mesin Conveyor untuk menempelkan label ke Botol
-
-
-• 3D CAD Modeling: SolidWorks (Part Design, Assembly, Exploded View, Motion Study dasar)
-• 2D Technical Drafting: AutoCAD & SolidWorks Drawing (Standar ISO/JIS, GD&T, Toleransi & Suaian, Etiket & BOM)
-• Pengetahuan Teknik: Gambar Teknik Mesin, Pemilihan Elemen Mesin, Dasar Proses Pemesinan & Manufaktur
-
 
 🛠️ Kompetensi Teknis & Perangkat Lunak
 

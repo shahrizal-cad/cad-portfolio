@@ -31,3 +31,10 @@ Repositori ini memuat beberapa kumpulan hasil proyek perancangan mekanik, pemode
 • 3D CAD Modeling: SolidWorks (Part Design, Assembly, Exploded View, Motion Study dasar)
 • 2D Technical Drafting: AutoCAD & SolidWorks Drawing (Standar ISO/JIS, GD&T, Toleransi & Suaian, Etiket & BOM)
 • Pengetahuan Teknik: Gambar Teknik Mesin, Pemilihan Elemen Mesin, Dasar Proses Pemesinan & Manufaktur
+
+
+🛠️ Kompetensi Teknis & Perangkat Lunak
+
+• 3D CAD Modeling: SolidWorks (Part Design, Assembly, Exploded View, Motion Study dasar)
+• 2D Technical Drafting: AutoCAD & SolidWorks Drawing (Standar ISO/JIS, GD&T, Toleransi & Suaian, Etiket & BOM)
+• Pengetahuan Teknik: Gambar Teknik Mesin, Pemilihan Elemen Mesin, Dasar Proses Pemesinan & Manufaktur

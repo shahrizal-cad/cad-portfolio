@@ -7,7 +7,7 @@ Mahasiswa D4 Rekayasa Perancangan Mekanik (Semester 6) – Politeknik Manufaktur
 
 📌 Tentang Portofolio Ini
 
-Repositori ini memuat beberapa kumpulan hasil proyek perancangan mekanik, pemodelan komponen dan perakitan 3D (Part & Assembly), serta gambar kerja teknik 2D (Manufacturing-Ready Technical Drawings) sesuai standar ISO/JIS.
+Repositori ini memuat beberapa kumpulan hasil proyek perancangan mekanik, pemodelan komponen dan perakitan 3D (Part & Assembly), serta gambar kerja teknik 2D (Manufacturing-Ready Technical Drawings) sesuai standar ISO.
 
 📄 Dokumen Portofolio Lengkap
 

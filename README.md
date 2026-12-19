@@ -12,16 +12,17 @@ Repositori ini memuat beberapa kumpulan hasil proyek perancangan mekanik, pemode
 📄 Dokumen Portofolio Lengkap
 
 👉 Klik di sini untuk membuka / mengunduh Portofolio Lengkap (PDF)
-(Pastikan nama file PDF yang diunggah ke GitHub sama persis dengan nama file di dalam tanda kurung di atas)
+(SPM Machine Design with Magazine and Pneumatic.pdf)
+(Coveyor Labelling Machine.pdf)
 
 🖼️ Cuplikan Karya (Selected Projects)
 
-1. SPM Machine Design with Magazine and Pneumatic.pdf
+1. [Nama Proyek 1,Special Purpose Machine Design with Magazine and Penumatic]
 
 • Software: SolidWorks (3D Modeling & Assembly), AutoCAD (2D Drafting)
 • Deskripsi: Pemodelan komponen rakitan mekanik beserta penyusunan gambar kerja lengkap dengan toleransi dimensi dan geometris (GD&T) serta Bill of Materials (BOM).
 
-2. [Nama Proyek 2, Conveyor Labenglling Machine]
+2. [Nama Proyek 2, Conveyor Labelling Machine]
 
 • Software: SolidWorks (3D Modelling) dan Autocad (2D Drafting)
 • Deskripsi: Rancangan Mesin Conveyor untuk menempelkan label ke Botol

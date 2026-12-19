@@ -16,8 +16,7 @@ Repositori ini memuat beberapa kumpulan hasil proyek perancangan mekanik, pemode
 
 🖼️ Cuplikan Karya (Selected Projects)
 
-
-1. [Nama Proyek 1, Special Purpose Machine Design with Magazine and Pneumatic]
+1. SPM Machine Design with Magazine and Pneumatic.pdf
 
 • Software: SolidWorks (3D Modeling & Assembly), AutoCAD (2D Drafting)
 • Deskripsi: Pemodelan komponen rakitan mekanik beserta penyusunan gambar kerja lengkap dengan toleransi dimensi dan geometris (GD&T) serta Bill of Materials (BOM).

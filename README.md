@@ -27,6 +27,11 @@ Repositori ini memuat beberapa kumpulan hasil proyek perancangan mekanik, pemode
 • Software: SolidWorks (3D Modelling) dan Autocad (2D Drafting)
 • Deskripsi: Rancangan Mesin Conveyor untuk menempelkan label ke Botol
 
+3. Special Purpose Machine
+• Software: SolidWorks (3D Modelling) dan (Drafting)
+• Deskripsi: Rancangan Conveyor mengubah arah kardus dengan menggunakan penumatic dan sensor 
+
+
 🛠️ Kompetensi Teknis & Perangkat Lunak
 
 • 3D CAD Modeling: SolidWorks (Part Design, Assembly, Exploded View, Motion Study dasar)
